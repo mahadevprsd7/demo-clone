@@ -1,0 +1,62 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #f4f4f9;
+}
+
+.profile-card {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.profile-card img {
+    width: 250px;
+    height: 250px;
+    border-radius: 60%;
+    object-fit: cover;
+    margin-bottom: 5px;
+}
+
+h1 {
+    color: #333;
+    font-size: 25px;
+}
+
+h6 {
+    color: #777;
+    font-size: small;
+}
+
+.about {
+    color: #555;
+    font-size: small;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.skills {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.skills li {
+    display: inline-block;
+    background-color: #eef3ff;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.light {
+    background-color: white;
+    color: black;
+}
